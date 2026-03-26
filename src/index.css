@@ -1,0 +1,47 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-dark text-slate-300 font-sans antialiased overflow-x-hidden;
+  }
+}
+
+@layer components {
+  .btn-tech-solid {
+    @apply relative bg-white text-black px-8 py-3.5 border border-white font-mono font-bold tracking-tight hover:bg-slate-200 transition-all active:translate-x-[1px] active:translate-y-[1px] rounded-none;
+    box-shadow: 4px 4px 0px 0px rgba(255, 255, 255, 0.2);
+  }
+
+  .btn-tech-dashed {
+    @apply relative bg-transparent text-white px-8 py-3.5 border border-dashed border-slate-700 font-mono font-bold tracking-tight hover:bg-white/5 hover:border-white transition-all rounded-none;
+  }
+
+  .btn-tech-danger {
+    @apply relative bg-danger/10 text-danger px-8 py-3.5 border border-danger/40 font-mono font-bold tracking-tight hover:bg-danger/20 transition-all rounded-none;
+    box-shadow: 4px 4px 0px 0px rgba(239, 68, 68, 0.3);
+  }
+
+  .btn-tech-success {
+    @apply relative bg-secondary/10 text-secondary px-8 py-3.5 border border-secondary/40 font-mono font-bold tracking-tight hover:bg-secondary/20 transition-all rounded-none;
+    box-shadow: 4px 4px 0px 0px rgba(59, 130, 246, 0.3);
+  }
+
+  .cyber-button {
+    @apply relative overflow-hidden bg-white text-black px-5 py-3 border border-white font-mono font-bold tracking-wider hover:bg-slate-200 transition-all duration-300 rounded-none;
+  }
+
+  .cyber-card {
+    @apply bg-[#050510] border border-slate-800 p-6 shadow-[0_4px_20px_rgba(0,0,0,0.5)] relative font-mono transition-colors hover:border-slate-600 rounded-sm;
+  }
+
+  .cyber-input {
+    @apply w-full bg-[#050510] border border-slate-800 rounded-sm p-3 text-white font-mono focus:outline-none focus:border-slate-500 focus:ring-1 focus:ring-slate-500 transition-colors;
+  }
+}
+
+.bg-cyber-grid {
+  background-size: 30px 30px;
+  background-position: -1px -1px;
+}

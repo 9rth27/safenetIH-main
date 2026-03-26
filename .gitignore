@@ -1,0 +1,29 @@
+# Python venv
+backend/.venv/
+backend/mongodb-data/
+
+# Node modules
+node_modules/
+
+# Build / cache
+dist/
+/.vite
+
+# Environment
+.env
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+node_modules
+dist
+.env
+.env.local
+coverage
+.eslintcache
+backend/.venv/
+**/__pycache__/
+*.py[cod]
